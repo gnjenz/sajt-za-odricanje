@@ -1,0 +1,61 @@
+<section class="start-page">
+  <div class="start-card">
+    <h1>Forma za odricanje</h1>
+    <p class="start-intro">Popuni osnovne podatke i unesi razlog odricanja.</p>
+
+    <div *ngIf="errorMessage()" class="start-error">
+      {{ errorMessage() }}
+    </div>
+
+    <form
+      class="renunciation-form"
+      (submit)="$event.preventDefault()"
+    >
+      <label for="odrice-se">Ko se odrice:</label>
+      <input
+        id="odrice-se"
+        name="odriceSe"
+        type="text"
+        #submittedBy
+        placeholder="Unesite svoje ili ime osobe koja se odrice"
+        required
+      />
+
+      <label for="koga-se-odrice">Koga se odrice:</label>
+      <input
+        id="koga-se-odrice"
+        name="kogaSeOdrice"
+        type="text"
+        #renouncedTarget
+        placeholder="Unesite ime osobe ili stvari koje se odricete"
+        required
+      />
+
+      <label for="razlog">Razlog zbog kog se odrice:</label>
+      <textarea
+        id="razlog"
+        name="razlog"
+        rows="7"
+        #renunciationReason
+        maxlength="200"
+        placeholder="Unesite razlog odricanja"
+      ></textarea>
+
+      <div class="form-actions">
+        <button
+          class="submit-button"
+          type="button"
+          (click)="onSubmit(submittedBy.value, renouncedTarget.value, renunciationReason.value)"
+        >
+          Dodaj
+        </button>
+      </div>
+    </form>
+
+    <div *ngIf="showPreview" class="renunciation-preview">
+      <p><strong>{{ submittedBy }}</strong> se javno odrice <strong>{{ renouncedTarget }}</strong>.</p>
+      <p>Razlog:</p>
+      <p>{{ renunciationReason || 'Nije naveden razlog.' }}</p>
+    </div>
+  </div>
+</section>

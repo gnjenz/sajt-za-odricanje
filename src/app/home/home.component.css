@@ -1,0 +1,30 @@
+.about-renunciation {
+  padding: 88px 32px 110px;
+  background: linear-gradient(180deg, rgba(255, 248, 240, 0.96), rgba(232, 220, 205, 0.92));
+}
+
+.about-renunciation-content {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 40px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.62);
+  box-shadow: 0 18px 40px rgba(57, 41, 30, 0.12);
+  line-height: 1.9;
+  font-size: 1.18rem;
+}
+
+.about-renunciation-content p + p {
+  margin-top: 22px;
+}
+
+@media (max-width: 768px) {
+  .about-renunciation {
+    padding: 64px 20px 80px;
+  }
+
+  .about-renunciation-content {
+    padding: 24px;
+    font-size: 1.02rem;
+  }
+}

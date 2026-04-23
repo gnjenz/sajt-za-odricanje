@@ -1,0 +1,43 @@
+<section class="catalog-page">
+  <div class="catalog-shell">
+    <h1>Katalog odricanja</h1>
+    <p class="catalog-intro">Ovde se prikazuju sve potvrdene objave odricanja.</p>
+
+    <div *ngIf="isLoading()" class="catalog-empty">
+      Ucitavanje objava...
+    </div>
+
+    <div *ngIf="errorMessage()" class="catalog-empty">
+      {{ errorMessage() }}
+    </div>
+
+    <div *ngIf="!isLoading() && !errorMessage() && entries().length === 0" class="catalog-empty">
+      Jos nema objava. Popuni formu i dodaj prvo odricanje.
+    </div>
+
+    <article *ngFor="let entry of entries()" class="catalog-entry">
+      <div class="catalog-entry-top">
+        <div class="catalog-entry-content">
+          <p>
+            <strong>{{ entry.submittedBy }}</strong> se javno odrice
+            <strong>{{ entry.renouncedTarget }}</strong>.
+          </p>
+          <p>Razlog:</p>
+          <p>{{ entry.renunciationReason || 'Nije naveden razlog.' }}</p>
+        </div>
+
+        <button
+          class="like-button"
+          type="button"
+          [class.like-button-disabled]="hasLiked(entry.id)"
+          [disabled]="hasLiked(entry.id)"
+          (click)="likeEntry(entry.id)"
+          aria-label="Lajkuj objavu"
+        >
+          <span class="like-icon">&hearts;</span>
+          <span class="like-count">{{ entry.likes }}</span>
+        </button>
+      </div>
+    </article>
+  </div>
+</section>

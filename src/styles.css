@@ -1,1 +1,11 @@
-/* You can add global styles to this file, and also import other style files */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: linear-gradient(180deg, #f4ede4 0%, #ece0d2 100%);
+    color: #1f2937;
+}

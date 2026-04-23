@@ -1,0 +1,95 @@
+.catalog-page {
+  min-height: calc(100vh - 88px);
+  padding: 56px 20px 90px;
+  background: linear-gradient(180deg, #f4ede4 0%, #e8dccd 100%);
+}
+
+.catalog-shell {
+  width: min(1100px, 100%);
+  margin: 0 auto;
+}
+
+.catalog-shell h1 {
+  margin-bottom: 12px;
+  text-align: center;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  color: #1f2937;
+}
+
+.catalog-intro {
+  margin-bottom: 30px;
+  text-align: center;
+  color: #4b5563;
+  font-size: 1.05rem;
+}
+
+.catalog-empty,
+.catalog-entry {
+  width: min(92vw, 100%);
+  margin: 0 auto 24px;
+  padding: 28px 32px;
+  border: 3px solid #000000;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.88);
+  color: #111827;
+  line-height: 1.8;
+}
+
+.catalog-entry p + p {
+  margin-top: 10px;
+}
+
+.catalog-entry-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.catalog-entry-content {
+  flex: 1;
+}
+
+.like-button {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-width: 70px;
+  border: none;
+  background: transparent;
+  color: #e8dccd;
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.like-button:hover {
+  color: #000000;
+  transform: translateY(-1px);
+}
+
+.like-button-disabled {
+  cursor: default;
+}
+
+.like-button-disabled:hover {
+  color: #000000;
+  transform: none;
+}
+
+.like-icon {
+  font-size: 2.35rem;
+  line-height: 1;
+}
+
+.like-count {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+@media (max-width: 768px) {
+  .catalog-entry-top {
+    gap: 18px;
+  }
+}

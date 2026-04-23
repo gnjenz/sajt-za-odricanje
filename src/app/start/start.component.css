@@ -1,0 +1,112 @@
+.start-page {
+  min-height: calc(100vh - 88px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 20px;
+  background: linear-gradient(180deg, #f4ede4 0%, #e8dccd 100%);
+}
+
+.start-card {
+  width: min(680px, 100%);
+  padding: 40px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: 0 18px 40px rgba(57, 41, 30, 0.12);
+}
+
+.start-card h1 {
+  margin-bottom: 16px;
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: #1f2937;
+  text-align: center;
+}
+
+.start-intro {
+  margin-bottom: 28px;
+  font-size: 1.08rem;
+  line-height: 1.7;
+  color: #374151;
+  text-align: center;
+}
+
+.start-error {
+  margin-bottom: 24px;
+  padding: 16px 18px;
+  border: 2px solid #b91c1c;
+  border-radius: 16px;
+  background: rgba(254, 242, 242, 0.95);
+  color: #991b1b;
+  text-align: center;
+}
+
+.renunciation-form {
+  display: grid;
+  gap: 14px;
+}
+
+.renunciation-form label {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.renunciation-form input,
+.renunciation-form textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid rgba(31, 41, 55, 0.16);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #1f2937;
+  font: inherit;
+}
+
+.renunciation-form textarea {
+  resize: vertical;
+  min-height: 160px;
+}
+
+.renunciation-form input:focus,
+.renunciation-form textarea:focus {
+  outline: 2px solid rgba(31, 157, 85, 0.28);
+  border-color: #1f9d55;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.submit-button {
+  border: none;
+  border-radius: 999px;
+  padding: 14px 30px;
+  background: #1f9d55;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.submit-button:hover {
+  background: #18864a;
+  transform: translateY(-1px);
+}
+
+.renunciation-preview {
+  width: min(92vw, 1100px);
+  margin: 36px auto 0;
+  padding: 28px 32px;
+  border: 3px solid #000000;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.88);
+  color: #111827;
+  line-height: 1.8;
+}
+
+.renunciation-preview p + p {
+  margin-top: 10px;
+}
