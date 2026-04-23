@@ -1,5 +1,12 @@
 [
   {
+    "id": "test-host-1",
+    "submittedBy": "Test",
+    "renouncedTarget": "Hosting",
+    "renunciationReason": "provera",
+    "likes": 1
+  },
+  {
     "id": "1776976545939-xndkpr",
     "submittedBy": "Dragan",
     "renouncedTarget": "Milana",
