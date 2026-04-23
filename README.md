@@ -36,6 +36,23 @@ ng build
 
 This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
+## Shared data and deployment
+
+The app now stores posts through the server, so all users see the same list as long as they use the same deployed app.
+
+For deployment, the project is prepared for Render:
+
+1. Push the repository to GitHub.
+2. Create a new Blueprint service on Render and select the repository.
+3. Render will read `render.yaml`, build the Angular SSR app, and run the Express server.
+4. Posts are stored in `renunciations.json` inside the mounted disk path from the `DATA_DIR` environment variable.
+
+Important:
+
+- shared posts require one deployed server that everyone opens
+- the mounted disk keeps data across restarts and redeploys
+- local `data/renunciations.json` is still used when you run the app on your own machine
+
 ## Running unit tests
 
 To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
